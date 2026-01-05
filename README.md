@@ -23,7 +23,6 @@ The dashboard highlights a major **"Reality Check"** for tech roles:
 * **Role-Based Filtering:** Compare demand and pay for roles like *Data Analyst, Software Engineer, Product Manager*, etc.
 * **City-Wise Comparison:** Analyze 10 cities including *Bangalore, Hyderabad, Pune, Noida, and Mumbai.*
 * **Financial Breakdown:** Track Monthly Salary vs. Total Expenses (Rent + Food + Extra Costs).
-* **Quality of Life Metrics:** View City **Traffic Index**, **Internet Access**, and **Smart Living Scores**.
 * **Demand Index:** See which cities are currently "Hot" for your specific job role.
 
 ---
@@ -31,7 +30,7 @@ The dashboard highlights a major **"Reality Check"** for tech roles:
 ## 📂 Project Structure
 * 📁 **Dataset/**: `Smart_city_dataset.csv` (The raw data containing 30k rows).
 * 📁 **Dashboard/**: `job role and city analysis.pbix` (The interactive Power BI file).
-* 📁 **Screenshots/**: *(Add images of your dashboard here to make the README look great!)*
+* 📁 **Screenshots/**
 
 ---
 
@@ -51,6 +50,5 @@ The dashboard highlights a major **"Reality Check"** for tech roles:
 ---
 
 ## 🌟 About the Author
-I am a Data Enthusiast focused on building tools that help people make smarter, data-driven life decisions.
+I am  Aspiring  Data analyst focused on building tools .
 
-Feel free to ⭐ this repository if you find it helpful!
